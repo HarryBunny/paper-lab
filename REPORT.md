@@ -4,14 +4,14 @@
 > A one-week result is an anecdote, not evidence. See the backtest section before deciding anything.
 
 **Window:** 2026-11-24T11:32Z → 2026-12-01T11:32Z (running)  
-**Last update:** 2026-11-30T00:43Z  
+**Last update:** 2026-11-30T09:46Z  
 **Market regime:** trend_down
 
 | | Value | Return |
 |---|---:|---:|
 | Bot (paper) | £1,000.00 | +0.00% |
-| Buy & hold, equal-weight basket | £988.36 | -1.16% |
-| Buy & hold, BTC only | £994.03 | -0.60% |
+| Buy & hold, equal-weight basket | £992.24 | -0.78% |
+| Buy & hold, BTC only | £987.59 | -1.24% |
 
 Max drawdown 0.0% · closed trades 0 · win rate —% · profit factor — · avg —R · fees paid £0.00
 
