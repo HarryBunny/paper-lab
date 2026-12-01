@@ -3,15 +3,15 @@
 > Paper money only. Simulated fills at Kraken Pro Tier 1 taker fees (0.80% a side) plus slippage.
 > A one-week result is an anecdote, not evidence. See the backtest section before deciding anything.
 
-**Window:** 2026-11-24T11:32Z → 2026-12-01T11:32Z (running)  
-**Last update:** 2026-11-30T23:20Z  
+**Window:** 2026-11-24T11:32Z → 2026-12-01T11:32Z (finished)  
+**Last update:** 2026-12-01T12:08Z  
 **Market regime:** trend_down
 
 | | Value | Return |
 |---|---:|---:|
 | Bot (paper) | £1,000.00 | +0.00% |
-| Buy & hold, equal-weight basket | £996.93 | -0.31% |
-| Buy & hold, BTC only | £985.59 | -1.44% |
+| Buy & hold, equal-weight basket | £1,023.09 | +2.31% |
+| Buy & hold, BTC only | £1,016.52 | +1.65% |
 
 Max drawdown 0.0% · closed trades 0 · win rate —% · profit factor — · avg —R · fees paid £0.00
 
@@ -39,6 +39,7 @@ None yet.
 
 ## Event log
 
+- `2026-12-01 12:08Z` 🏁 Test finished. Final equity £1,000.00
 - `2026-11-24 12:17Z` 🔎 data: LINK 1h: 168 zero-volume bar(s)
 - `2026-11-24 12:17Z` 🔎 data: LINK 4h: 4 zero-volume bar(s)
 - `2026-11-24 12:17Z` 🔎 data: ADA 1h: 183 zero-volume bar(s)

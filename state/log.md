@@ -14,3 +14,4 @@
 - `2026-11-24 12:17Z` 🔎 data: ADA 1h: 183 zero-volume bar(s)
 - `2026-11-24 12:17Z` 🔎 data: LINK 4h: 4 zero-volume bar(s)
 - `2026-11-24 12:17Z` 🔎 data: LINK 1h: 168 zero-volume bar(s)
+- `2026-12-01 12:08Z` 🏁 Test finished. Final equity £1,000.00
